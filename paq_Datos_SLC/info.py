@@ -78,7 +78,7 @@ class Information:
     def object_type(self):
         if self.identifier.get("found") == 1:
             object_type = self.identifier['object_type'][0]
-            if object_type == 'Comet' or object_type == 'Comet (Fragment)':
+            if object_type == 'Comet' or object_type == 'Comet (Fragment)' or object_type == "Comet (Forced Orbit)":
                 return 'Cometa'
             elif object_type == 'Interstellar':
                 return 'Objeto Interestelar'
